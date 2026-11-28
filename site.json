@@ -1,0 +1,15 @@
+{
+  "name": "Circuit Notes",
+  "tagline": "Tech and AI in plain English",
+  "icon": "⚡",
+  "author": "Your Name",
+  "email": "you@example.com",
+  "url": "",
+  "domain": "",
+  "posts_per_page": 5,
+  "links": { "GitHub": "https://github.com/your-username" },
+  "newsletter_action": "",
+  "contact_form_action": "",
+  "goatcounter": "",
+  "giscus": { "repo": "", "repo_id": "", "category": "", "category_id": "" }
+}

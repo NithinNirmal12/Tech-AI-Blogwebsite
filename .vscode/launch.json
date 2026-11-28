@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Preview blog (build + serve)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/build.py",
+      "args": ["--serve"],
+      "console": "integratedTerminal"
+    }
+  ]
+}
